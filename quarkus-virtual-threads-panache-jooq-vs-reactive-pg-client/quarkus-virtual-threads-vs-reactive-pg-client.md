@@ -1,4 +1,4 @@
-# Relatório Didático: Quarkus A (Virtual Threads) vs Quarkus B (Reativo)
+# Quarkus: Virtual Threads + Panache + jOOQ vs Mutiny + Reactive PgClient
 
 > **Resumo em 30 segundos:** Não existe vencedor absoluto.
 > - **Backend B (Mutiny + Reactive PgClient)** ganha de lavada em **startup (1,85×)**, **memória (até −49% RAM sob carga)**, **queries simples / escritas diretas (~2× RPS)** e **velocidade para rejeitar conflitos (2,5×)**.
