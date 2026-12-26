@@ -1,0 +1,142 @@
+[
+  {
+    "name": "saas-offset-deep-p1000",
+    "concurrency": 24,
+    "duration_sec": 6.064490675,
+    "total_reqs": 1273,
+    "ok": 1273,
+    "status_map": {
+      "200": 1273
+    },
+    "net_errors": 0,
+    "rps": 209.9104555058121,
+    "avg_ms": 113.6373275726631,
+    "p50_ms": 110.008,
+    "p95_ms": 160.834,
+    "p99_ms": 211.995,
+    "max_ms": 352.775
+  },
+  {
+    "name": "saas-keyset-5page-scroll",
+    "concurrency": 24,
+    "duration_sec": 6.197370466,
+    "total_reqs": 703,
+    "ok": 703,
+    "status_map": {
+      "200": 703
+    },
+    "net_errors": 0,
+    "rps": 113.43520673111234,
+    "avg_ms": 206.1619274537698,
+    "p50_ms": 189.267,
+    "p95_ms": 363.27,
+    "p99_ms": 462.896,
+    "max_ms": 609.219
+  },
+  {
+    "name": "saas-search-keyset",
+    "concurrency": 24,
+    "duration_sec": 6.026749268,
+    "total_reqs": 4185,
+    "ok": 4185,
+    "status_map": {
+      "200": 4185
+    },
+    "net_errors": 0,
+    "rps": 694.4041993286388,
+    "avg_ms": 34.393789008363264,
+    "p50_ms": 26.355,
+    "p95_ms": 79.159,
+    "p99_ms": 195.678,
+    "max_ms": 256.063
+  },
+  {
+    "name": "saas-search-offset-count",
+    "concurrency": 24,
+    "duration_sec": 6.767248279,
+    "total_reqs": 322,
+    "ok": 322,
+    "status_map": {
+      "200": 322
+    },
+    "net_errors": 0,
+    "rps": 47.582117091702465,
+    "avg_ms": 467.93286956521746,
+    "p50_ms": 347.604,
+    "p95_ms": 1232.3,
+    "p99_ms": 1452.751,
+    "max_ms": 1611.722
+  },
+  {
+    "name": "saas-mix-realistic-c40",
+    "concurrency": 40,
+    "duration_sec": 10.06462609,
+    "total_reqs": 4519,
+    "ok": 4519,
+    "status_map": {
+      "200": 4072,
+      "201": 447
+    },
+    "net_errors": 0,
+    "rps": 448.99829954835405,
+    "avg_ms": 88.7047132108874,
+    "p50_ms": 76.629,
+    "p95_ms": 196.89,
+    "p99_ms": 277.275,
+    "max_ms": 434.81
+  },
+  {
+    "name": "saas-signup-then-read-c32",
+    "concurrency": 32,
+    "duration_sec": 6.036420622,
+    "total_reqs": 2581,
+    "ok": 2581,
+    "status_map": {
+      "200": 2581
+    },
+    "net_errors": 0,
+    "rps": 427.5712647646574,
+    "avg_ms": 74.07901123595528,
+    "p50_ms": 61.912,
+    "p95_ms": 208.12,
+    "p99_ms": 259.527,
+    "max_ms": 316.503
+  },
+  {
+    "name": "saas-hot-row-race-50u",
+    "concurrency": 50,
+    "duration_sec": 0.394715937,
+    "total_reqs": 250,
+    "ok": 19,
+    "status_map": {
+      "200": 19,
+      "409": 231
+    },
+    "net_errors": 0,
+    "rps": 633.3668761897495,
+    "avg_ms": 59.024772000000006,
+    "p50_ms": 55.635,
+    "p95_ms": 106.506,
+    "p99_ms": 111.295,
+    "max_ms": 112.667,
+    "notes": "version 0 -\u003e 19 (esperado +19 se sem conflito, real +19); final_title=\"Edicao wave 4 user 19\""
+  },
+  {
+    "name": "saas-stale-tab-overwrite",
+    "concurrency": 2,
+    "duration_sec": 0.013541146,
+    "total_reqs": 2,
+    "ok": 2,
+    "status_map": {
+      "200": 2
+    },
+    "net_errors": 0,
+    "rps": 0,
+    "avg_ms": 0,
+    "p50_ms": 0,
+    "p95_ms": 0,
+    "p99_ms": 0,
+    "max_ms": 0,
+    "notes": "GET Alice=200(v0), GET Bob=200(v0) -\u003e PATCH Alice=200, PATCH Bob=200 -\u003e final=\"Nome alterado pelo Bob\" (v2) | LOST_UPDATE=true"
+  }
+]
