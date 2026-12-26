@@ -6,7 +6,8 @@ set -euo pipefail
 # Recommended VPS: 8-16 GiB RAM, 4-8 vCPUs, PostgreSQL 17 with 50,000 rows.
 # ==============================================================================
 
-REPO_BACKENDS_DIR="${REPO_BACKENDS_DIR:?Set REPO_BACKENDS_DIR to svelte-runes-tailwind path}"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_BACKENDS_DIR="${REPO_BACKENDS_DIR:-$(cd "$SCRIPT_DIR/../../apps" && pwd)}"
 BENCH_BIN="${BENCH_BIN:?Set BENCH_BIN to compiled bench_matrix binary}"
 JDK_HOME="${JDK_HOME:-$HOME/.sdkman/candidates/java/25.0.5.1+2-tem}"
 GRAAL_HOME="${GRAAL_HOME:-$HOME/.sdkman/candidates/java/25.0.5.1-graal}"

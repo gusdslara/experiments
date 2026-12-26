@@ -12,6 +12,7 @@
 | [`docs/04-concorrencia-e-guia-de-decisao.md`](./docs/04-concorrencia-e-guia-de-decisao.md) | Os 3 problemas de concorrência em SaaS, diagrama Alice & Bob e guia de decisão |
 | [`docs/05-auditoria-codigo-e-seguranca.md`](./docs/05-auditoria-codigo-e-seguranca.md) | Auditoria estática linha a linha, LOC dos adaptadores, lacunas de segurança e riscos GraalVM |
 | [`docs/06-plano-vps-graalvm-vs-jdk.md`](./docs/06-plano-vps-graalvm-vs-jdk.md) | **Plano pronto para VPS** (OpenJDK 25 Just-in-Time vs Oracle GraalVM 25 Native Image) |
+| [`apps/`](./apps/) | **Código-fonte completo** dos 4 backends Quarkus (`A1`, `A2`, `B1`, `B2`) + frontend Svelte 5 |
 | [`proof/`](./proof/) | Scripts Go/Shell (`scripts/`), **9 JSONs brutos** (`results/`) e **9 logs do Quarkus** (`logs/`) |
 
 ---

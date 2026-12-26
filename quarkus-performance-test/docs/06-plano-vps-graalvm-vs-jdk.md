@@ -51,11 +51,14 @@ Ele mede automaticamente, **para cada combinação**:
 - Salva tudo em `vps_results/` (JSONs + logs + `summary.csv`).
 
 ```bash
+# 0. Clone o repositório completo (já inclui os 4 backends em apps/)
+git clone https://github.com/gusdslara/experiments.git
+cd experiments
+
 # 1. Compile o gerador de carga Go
 go build -o ./bench_matrix ./quarkus-performance-test/proof/scripts/bench_matrix.go
 
-# 2. Ajuste as variáveis conforme sua VPS e execute (modo OpenJDK 25 + GraalVM Native 25)
-export REPO_BACKENDS_DIR=/caminho/para/svelte-runes-tailwind
+# 2. Ajuste as variáveis conforme sua VPS e execute (REPO_BACKENDS_DIR já aponta para ./quarkus-performance-test/apps)
 export BENCH_BIN=$PWD/bench_matrix
 export JDK_HOME="$HOME/.sdkman/candidates/java/25.0.5.1+2-tem"
 export GRAAL_HOME="$HOME/.sdkman/candidates/java/25.0.5.1-graal"

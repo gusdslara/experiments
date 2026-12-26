@@ -16,6 +16,7 @@ Comparativo prático no **PostgreSQL 17 (50.000 linhas)** isolando a **camada de
 | :--- | :--- |
 | **Apresentação principal** *(comece aqui)* | [quarkus-performance-test/README.md](./quarkus-performance-test/README.md) |
 | **Gist público (versão leitura rápida)** | https://gist.github.com/gusdslara/2a8dcab8e234a4e0c1d29f0c99855260 |
+| **Código-fonte (`apps/`: 4 backends + Svelte)** | [quarkus-performance-test/apps/](./quarkus-performance-test/apps/) |
 | **Documentação detalhada (`docs/`)** | [quarkus-performance-test/docs/](./quarkus-performance-test/docs/) |
 | **Provas brutas (`proof/`: scripts, JSONs e logs)** | [quarkus-performance-test/proof/](./quarkus-performance-test/proof/) |
 
