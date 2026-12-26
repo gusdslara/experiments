@@ -4,14 +4,16 @@ Repositório público de experimentos técnicos, comparativos de arquitetura e b
 
 ## Experimentos
 
-### 1. Quarkus: Virtual Threads + REST + Hibernate Panache + jOOQ vs Mutiny + Reactive PgClient
+### 1. Quarkus 2×2 Matrix: Virtual Threads vs Mutiny Reactive × Hibernate Panache vs SQL Puro
 
-Comparativo prático no PostgreSQL 17 (50.000 linhas) entre duas arquiteturas Quarkus com mesma API e mesmos limites de pool/bulkhead:
+Comparação **justa** no PostgreSQL 17 (50.000 linhas) isolando a **camada de endpoint (HTTP)** da **camada de banco (ORM vs SQL puro)**:
 
-- **Backend A (Virtual Threads / Imperativo):** Quarkus REST + Java 25 Virtual Threads + Hibernate ORM with Panache + jOOQ + JDBC Agroal + Flyway
-- **Backend B (Reativo / Zero-ORM):** Quarkus REST + Vert.x Event Loop + Mutiny + Reactive PostgreSQL Client (sem Hibernate, sem JDBC, sem JTA)
+- **A1:** Virtual Threads + Hibernate Panache + jOOQ + JTA + JDBC
+- **A2:** Virtual Threads + **SQL puro JDBC** (sem ORM, sem JTA)
+- **B1-par / B1-seq:** Event Loop (`Uni`) + **SQL puro Reactive PgClient** (sem ORM, sem JTA)
+- **B2:** Event Loop (`Uni`) + **Hibernate Reactive Panache**
 
-Cobre micro-benchmarks, cenários reais de SaaS (scroll profundo, keyset pagination, busca GIN `pg_trgm`, carga mista, cadastro + leitura) e controle de concorrência (*race condition* no mesmo milissegundo e *lost update* humano).
+**Achado principal:** quase toda a diferença de startup (~2×), RAM (−22%) e RPS (~1,6–2,1×) veio de **ORM/Hibernate/JTA vs SQL puro**, e **não** de Virtual Threads vs Reativo. Com SQL puro, **A2 (VT + JDBC)** e **B1 (Reativo + PgClient)** ficam muito próximos.
 
 - **Relatório completo:** [quarkus-virtual-threads-panache-jooq-vs-reactive-pg-client/quarkus-virtual-threads-vs-reactive-pg-client.md](./quarkus-virtual-threads-panache-jooq-vs-reactive-pg-client/quarkus-virtual-threads-vs-reactive-pg-client.md)
 - **Gist público:** https://gist.github.com/gusdslara/2a8dcab8e234a4e0c1d29f0c99855260
