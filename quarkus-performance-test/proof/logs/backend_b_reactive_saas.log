@@ -1,0 +1,9 @@
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2026-12-26 11:12:31,282 INFO  [io.quarkus] (main) tasks-api-reactive 1.0.0-SNAPSHOT on JVM (powered by Quarkus 3.40.2.1) started in 4.602s. Listening on: http://0.0.0.0:8081
+2026-12-26 11:12:31,297 INFO  [io.quarkus] (main) Profile prod activated. 
+2026-12-26 11:12:31,298 INFO  [io.quarkus] (main) Installed features: [cache, cdi, hibernate-validator, micrometer, reactive-pg-client, rest, rest-jackson, smallrye-context-propagation, smallrye-fault-tolerance, smallrye-health, smallrye-openapi, swagger-ui, vertx]
+2026-12-26 11:12:32,380 WARN  [io.micrometer.core.instrument.MeterRegistry] (vert.x-eventloop-thread-7) This Gauge has been already registered (MeterId{name='postgresql.queue.size', tags=[tag(clientName=<default>),tag(clientType=sql)]}), the registration will be ignored. Note that subsequent logs will be logged at debug level.
+2026-12-26 11:14:04,391 INFO  [io.quarkus] (main) tasks-api-reactive stopped in 0.266s

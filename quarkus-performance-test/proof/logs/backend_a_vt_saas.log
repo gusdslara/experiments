@@ -1,0 +1,33 @@
+__  ____  __  _____   ___  __ ____  ______ 
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/ 
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \   
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/   
+2026-12-26 11:11:25,485 INFO  [io.quarkus] (main) tasks-api-vt 1.0.0-SNAPSHOT on JVM (powered by Quarkus 3.40.2.1) started in 12.339s. Listening on: http://0.0.0.0:8080
+2026-12-26 11:11:25,501 INFO  [io.quarkus] (main) Profile prod activated. 
+2026-12-26 11:11:25,501 INFO  [io.quarkus] (main) Installed features: [agroal, cache, cdi, flyway, hibernate-orm, hibernate-orm-panache, hibernate-validator, jdbc-postgresql, micrometer, narayana-jta, rest, rest-jackson, smallrye-context-propagation, smallrye-fault-tolerance, smallrye-health, smallrye-openapi, swagger-ui, vertx]
+2026-12-26 11:11:29,043 INFO  [org.jooq.Constants] (quarkus-virtual-thread-1) 
+                                      
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@  @@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@  @@  @@    @@@@@@@@@@
+@@@@@@@@@@  @@@@  @@  @@    @@@@@@@@@@
+@@@@@@@@@@        @@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@        @@        @@@@@@@@@@
+@@@@@@@@@@    @@  @@  @@@@  @@@@@@@@@@
+@@@@@@@@@@    @@  @@  @@@@  @@@@@@@@@@
+@@@@@@@@@@        @@  @  @  @@@@@@@@@@
+@@@@@@@@@@        @@        @@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@  @@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@  Thank you for using jOOQ 3.21.10 (Build date: 2026-11-17T11:22:43Z)
+                                      
+2026-12-26 11:11:29,048 INFO  [org.jooq.Constants] (quarkus-virtual-thread-1) 
+
+jOOQ tip of the day: Thinking of building a query with jOOQ and executing it elsewhere? Think again: https://blog.jooq.org/why-you-should-execute-jooq-queries-with-jooq/
+
+2026-12-26 11:11:29,322 WARN  [org.jooq.impl.DefaultExecuteContext.logVersionSupport] (quarkus-virtual-thread-5) Version mismatch         : Database version is older than what dialect SQLDialect.POSTGRES supports: 17.12 (Debian 17.12-0+deb13u1). Consider https://www.jooq.org/download/support-matrix to see what jOOQ version and edition supports which RDBMS versions.
+2026-12-26 11:12:21,233 INFO  [io.quarkus] (main) tasks-api-vt stopped in 0.140s
